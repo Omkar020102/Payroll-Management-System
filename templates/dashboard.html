@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Payroll Dashboard</title>
+
+<link rel="stylesheet" 
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<!-- Navbar -->
+
+<div class="navbar">
+
+<h2>
+💼 Payroll System
+</h2>
+
+
+<div>
+
+<a href="/salary">
+Salary Calculator
+</a>
+
+
+<a href="/logout">
+Logout
+</a>
+
+
+</div>
+
+
+</div>
+
+
+
+
+
+<div class="container">
+
+
+
+<h1>
+Payroll Dashboard
+</h1>
+
+
+<h3>
+Welcome {{session["username"]}}
+</h3>
+
+
+
+
+<div class="dashboard-grid">
+
+
+
+<!-- Salary Records -->
+
+<div class="card">
+
+
+<h3>
+Salary Records
+</h3>
+
+
+<h1>
+{{employee}}
+</h1>
+
+
+<p>
+Total Salary Entries
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- Total Salary -->
+
+
+<div class="card">
+
+
+<h3>
+Total Salary Paid
+</h3>
+
+
+<h1>
+₹ {{salary or 0}}
+</h1>
+
+
+<p>
+Monthly Payroll Amount
+</p>
+
+
+</div>
+
+
+
+
+
+<!-- User Role -->
+
+
+<div class="card">
+
+
+<h3>
+Role
+</h3>
+
+
+<h1>
+{{session["role"]}}
+</h1>
+
+
+<p>
+Current User Type
+</p>
+
+
+</div>
+
+
+
+</div>
+
+
+
+
+
+<br><br>
+
+
+
+<div style="text-align:center;">
+
+
+<a href="/salary" class="btn btn-success">
+
+💰 Calculate My Salary
+
+</a>
+
+<h2>Welcome {{ username }}</h2>
+
+{% if role=="Admin" %}
+
+<a href="/admin/add_employee" class="btn">
+
+Add Employee
+
+</a>
+
+<a href="/admin/salary" class="btn">
+
+Manage Salary
+
+</a>
+
+{% endif %}
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+</body>
+
+</html>
+<h2>Welcome {{ username }}</h2>
+
+{% if role == "Admin" %}
+
+<a href="/admin/salary">Manage Employee Salary</a><br><br>
+
+{% endif %}
+
+<a href="/salary">Salary Calculator</a><br><br>
+
+<a href="/logout">Logout</a>

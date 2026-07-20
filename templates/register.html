@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Create Account - Payroll</title>
+
+<link rel="stylesheet" 
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="auth-card">
+
+
+<h2>
+📝 Create Account
+</h2>
+
+
+
+<form method="POST">
+
+
+
+<label>
+Username
+</label>
+
+
+<input 
+type="text"
+name="username"
+placeholder="Enter Username"
+required>
+
+
+
+
+<label>
+Password
+</label>
+
+
+<input 
+type="password"
+name="password"
+placeholder="Enter Password"
+required>
+
+
+
+
+<label>
+Role
+</label>
+
+
+<select name="role">
+
+
+<option value="User">
+User
+</option>
+
+
+<option value="Admin">
+Admin
+</option>
+
+
+</select>
+
+
+
+
+<br><br>
+
+
+
+<button class="btn btn-primary">
+
+Register
+
+</button>
+
+
+
+</form>
+
+
+
+
+<br>
+
+
+<p style="text-align:center;">
+
+Already have account?
+
+<a href="/">
+Login Here
+</a>
+
+
+</p>
+
+
+
+</div>
+
+
+</body>
+
+</html>

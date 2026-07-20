@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Manage Employee Salary</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Manage Employee Salary</h2>
+
+<form method="POST">
+
+<label>Employee</label>
+
+<select
+name="username"
+onchange="window.location='?username='+this.value;"
+required>
+
+<option value="">Select Employee</option>
+
+{% for emp in employees %}
+
+<option
+value="{{ emp[0] }}"
+{% if emp[0]==selected_user %}selected{% endif %}>
+
+{{ emp[0] }}
+
+</option>
+
+{% endfor %}
+
+</select>
+
+<br><br>
+
+<label>Gross Salary</label>
+
+<input
+type="number"
+name="gross_salary"
+value="{{ gross_salary }}"
+required>
+
+<br><br>
+
+<label>Total Deductions</label>
+
+<input
+type="number"
+name="total_deductions"
+value="{{ total_deductions }}"
+required>
+
+<br><br>
+
+<label>Working Days</label>
+
+<input
+type="number"
+name="working_days"
+value="{{ working_days }}"
+required>
+
+<br><br>
+
+<button type="submit">
+
+Save Salary
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>

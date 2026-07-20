@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Payroll Login</title>
+
+<link rel="stylesheet" 
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+
+<body>
+
+
+<div class="auth-card">
+
+
+<h2>
+💼 Payroll System Login
+</h2>
+
+
+
+<form method="POST" action="/">
+
+
+
+<label>
+Username
+</label>
+
+
+<input type="text" 
+name="username"
+placeholder="Enter Username"
+required>
+
+
+
+<label>
+Password
+</label>
+
+
+<input type="password"
+name="password"
+placeholder="Enter Password"
+required>
+
+
+
+<br><br>
+
+
+
+<button class="btn btn-primary" type="submit">
+
+Login
+
+</button>
+
+
+
+</form>
+
+
+
+<br>
+
+
+
+<p style="text-align:center;">
+
+New User?
+
+<a href="/register">
+Create Account
+</a>
+
+
+</p>
+
+
+
+</div>
+
+
+
+</body>
+
+</html>

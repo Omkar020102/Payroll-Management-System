@@ -1,0 +1,568 @@
+/* ===========================
+   GLOBAL STYLE
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+body{
+
+    font-family:'Segoe UI', sans-serif;
+
+    background:#f4f7fb;
+
+    color:#333;
+
+}
+
+
+
+/* ===========================
+   NAVBAR
+=========================== */
+
+
+.navbar{
+
+    background:linear-gradient(90deg,#4e54c8,#8f94fb);
+
+    padding:15px 30px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    color:white;
+
+}
+
+
+
+.navbar h2{
+
+    margin:0;
+
+}
+
+
+
+.navbar a{
+
+    color:white;
+
+    text-decoration:none;
+
+    margin-left:20px;
+
+    font-weight:600;
+
+}
+
+
+
+.navbar a:hover{
+
+    opacity:.8;
+
+}
+
+
+
+
+
+/* ===========================
+   CONTAINER
+=========================== */
+
+
+.container{
+
+    width:90%;
+
+    max-width:1200px;
+
+    margin:40px auto;
+
+}
+
+
+
+
+
+
+/* ===========================
+   LOGIN / REGISTER
+=========================== */
+
+
+.auth-card{
+
+
+    width:420px;
+
+    background:white;
+
+    padding:35px;
+
+    margin:80px auto;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+
+}
+
+
+
+.auth-card h2{
+
+
+    text-align:center;
+
+    color:#4e54c8;
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+input,select{
+
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+
+    border-radius:10px;
+
+    border:1px solid #ddd;
+
+}
+
+
+
+input:focus,
+select:focus{
+
+
+    outline:none;
+
+    border-color:#4e54c8;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+ BUTTONS
+=========================== */
+
+
+.btn{
+
+
+    display:inline-block;
+
+    padding:12px 25px;
+
+    border-radius:10px;
+
+    border:none;
+
+    cursor:pointer;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+
+}
+
+
+
+.btn-primary{
+
+
+    background:#4e54c8;
+
+    color:white;
+
+}
+
+
+
+.btn-primary:hover{
+
+
+    background:#3438a5;
+
+}
+
+
+
+
+.btn-success{
+
+
+    background:#00b894;
+
+    color:white;
+
+}
+
+
+
+.btn-danger{
+
+
+    background:#d63031;
+
+    color:white;
+
+}
+
+
+
+
+
+
+/* ===========================
+ DASHBOARD CARDS
+=========================== */
+
+
+.dashboard-grid{
+
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:25px;
+
+
+}
+
+
+
+
+.card{
+
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+
+
+.card h3{
+
+
+    color:#555;
+
+}
+
+
+
+.card h1{
+
+
+    color:#4e54c8;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+ SALARY CALCULATOR
+=========================== */
+
+
+.salary-card{
+
+
+    width:550px;
+
+    margin:40px auto;
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:25px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+
+}
+
+
+
+.salary-title{
+
+
+    text-align:center;
+
+    color:#4e54c8;
+
+    margin-bottom:30px;
+
+
+}
+
+
+
+.btn-calculate{
+
+
+    width:100%;
+
+    padding:14px;
+
+    background:#4e54c8;
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+}
+
+
+
+.btn-calculate:hover{
+
+
+    background:#3438a5;
+
+}
+
+
+
+
+
+
+
+/* ===========================
+ SALARY RESULT
+=========================== */
+
+
+.salary-result{
+
+
+    margin-top:30px;
+
+    background:#f8f9fa;
+
+    padding:25px;
+
+    border-radius:15px;
+
+
+}
+
+
+
+.salary-row{
+
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:12px;
+
+    border-bottom:1px solid #ddd;
+
+
+}
+
+
+
+
+.net-salary{
+
+
+    margin-top:20px;
+
+    background:#d4edda;
+
+    color:#155724;
+
+    padding:20px;
+
+    text-align:center;
+
+    font-size:25px;
+
+    font-weight:bold;
+
+    border-radius:15px;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+ TABLE DESIGN
+=========================== */
+
+
+.table-box{
+
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+
+}
+
+
+
+table{
+
+
+    width:100%;
+
+    border-collapse:collapse;
+
+
+}
+
+
+
+th{
+
+
+    background:#4e54c8;
+
+    color:white;
+
+    padding:15px;
+
+
+}
+
+
+
+td{
+
+
+    padding:15px;
+
+    border-bottom:1px solid #ddd;
+
+
+}
+
+
+
+tr:hover{
+
+
+    background:#f5f5f5;
+
+
+}
+
+
+
+
+
+
+
+/* ===========================
+ BADGE
+=========================== */
+
+
+.badge{
+
+
+    padding:6px 12px;
+
+    border-radius:20px;
+
+    background:#8f94fb;
+
+    color:white;
+
+
+}
+
+
+
+
+
+
+
+
+/* ===========================
+ MOBILE RESPONSIVE
+=========================== */
+
+
+@media(max-width:600px){
+
+
+.auth-card,
+.salary-card{
+
+
+    width:90%;
+
+}
+
+
+
+.navbar{
+
+
+    flex-direction:column;
+
+}
+
+
+
+}
